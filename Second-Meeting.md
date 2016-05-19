@@ -8,5 +8,11 @@ We have decided to go with an engine to make development easier and to handle so
 
 The engine we have decided to go with is call LibGDX.
 
-First step download this jar:
-https://github.com/libgdx/libgdx/wiki/Project-Setup-Gradle
+So we should all read this tutorial so we know what is going on:
+
+Here is a youtube playlist:
+https://www.youtube.com/playlist?list=PLvnXjBkwUhDHHUDTkV42GscJHf3BplZtN
+
+Here is some reading:
+https://github.com/libgdx/libgdx/wiki
+
