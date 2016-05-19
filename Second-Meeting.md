@@ -13,6 +13,6 @@ So we should all read this tutorial so we know what is going on:
 Here is a youtube playlist:
 https://www.youtube.com/playlist?list=PLvnXjBkwUhDHHUDTkV42GscJHf3BplZtN
 
-Here is some reading:
+Here is a plethora of reading:
 https://github.com/libgdx/libgdx/wiki
 
